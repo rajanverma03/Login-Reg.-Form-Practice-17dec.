@@ -8,6 +8,7 @@
 </head>
 <body>
     <div class="container">
+        <!-- Login Form -->
         <div class="form-box active" id="login-form">
             <form action="index.php" method="post">
                 <h2>Login</h2>
@@ -21,17 +22,18 @@
             </form>
         </div>
 
+        <!-- Register Form -->
         <div class="form-box" id="register-form">
             <form action="index.php" method="post">
                 <h2>Register</h2>
                 <label name="name">Name</label>
-                <input type="text" placeholder="Name" required>
+                <input type="text" placeholder="Name" name="name" required>
                 <label name="email">E-mail</label>
                 <input type="email" placeholder="enter your email" name="email" autocomplete="off" required>
                 <label name="password">password</label>
                 <input type="password" placeholder="password" name="password" autocomplete="off" required>
                 <select name="role" required>
-                    <option value="#">--Select Role--</option>
+                    <option value="">--Select Role--</option>
                     <option value="user">User</option>
                     <option value="admin">Admin</option>
                 </select>
@@ -43,5 +45,7 @@
     </div>
     
     
+    <!-- JavaScript for switching between Login and Register forms -->
+    <script src="index.js"></script>
 </body>
 </html>
