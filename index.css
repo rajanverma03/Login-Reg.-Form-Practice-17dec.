@@ -25,6 +25,11 @@ body{
     background: whitesmoke;
     border-radius: 10px;
     box-shadow: 0 4px 20px rgb(0 0 0 / 0.1);
+    display: none;
+}
+
+.form-box.active{
+    display: block;
 }
 
 .form-box h2{
@@ -43,7 +48,7 @@ body{
     text-transform: capitalize;
 }
 
-.form-box input{
+.form-box input, select{
     width: 100%;
     padding: 12px 14px;
     margin-bottom: 18px;
@@ -83,15 +88,6 @@ body{
 
 .form-box button[type="submit"]:hover{
     background: #357abd;
-}
-
-.form-box button[type="reset"]{
-    background: #e2e6ea;
-    color: #333;
-}
-
-.form-box button[type="reset"]:hover{
-    background: #d3d8de;
 }
 
 .form-box p{
