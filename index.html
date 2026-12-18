@@ -3,48 +3,124 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FORM PRACTICE</title>
+    <title>Black Stone - Login & Register</title>
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <div class="container">
-        <!-- Login Form -->
-        <div class="form-box active" id="login-form">
-            <form action="index.php" method="post">
-                <h2>Login</h2>
-                <label name="email">E-mail</label>
-                <input type="email" placeholder="enter your email" name="email" autocomplete="off" required>
-                <label name="password">password</label>
-                <input type="password" placeholder="password" name="password" autocomplete="off" required>
-                <button type="submit" name="login">Login</button>
-                <p>Dont't have an account <a href="#">Register</a></p>
+    <!-- Main Two-Column Wrapper -->
+    <div class="page-wrapper">
 
-            </form>
+        <!-- Left Side: Brand & Hero Content -->
+        <div class="hero-section">
+            <div class="brand">
+                <!-- Simple Geometric Brand Icon -->
+                <svg class="brand-icon" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="3" y="3" width="30" height="30" rx="8" stroke="white" stroke-width="2.5"/>
+                    <path d="M12 18L16.5 22.5L24.5 13.5" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Black Stone</span>
+            </div>
+
+            <h1>Hey, Hello!</h1>
+            <p class="hero-subtitle">Join The Waitlist For The Design System!</p>
+            <p class="hero-description">
+                We provide all the advantages that can simplify all your financial
+                transactions without any further requirements
+            </p>
         </div>
 
-        <!-- Register Form -->
-        <div class="form-box" id="register-form">
-            <form action="index.php" method="post">
-                <h2>Register</h2>
-                <label name="name">Name</label>
-                <input type="text" placeholder="Name" name="name" required>
-                <label name="email">E-mail</label>
-                <input type="email" placeholder="enter your email" name="email" autocomplete="off" required>
-                <label name="password">password</label>
-                <input type="password" placeholder="password" name="password" autocomplete="off" required>
-                <select name="role" required>
-                    <option value="">--Select Role--</option>
-                    <option value="user">User</option>
-                    <option value="admin">Admin</option>
-                </select>
-                <button type="submit" name="register">Register</button>
-                <p>Already have an account <a href="#">Login</a></p>
+        <!-- Right Side: Auth Card Container -->
+        <div class="container">
 
-            </form>
+            <!-- Login Form -->
+            <div class="form-box active" id="login-form">
+                <form action="index.php" method="post">
+                    <h2>Welcome Back</h2>
+                    <p class="form-subtitle">Let's get started with your 30 days free trial.</p>
+
+                    <input type="email" placeholder="Username or E-mail" name="email" autocomplete="off" required>
+                    <input type="password" placeholder="Password" name="password" autocomplete="off" required>
+
+                    <div class="forgot-link">
+                        <a href="#">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit" name="login">Login</button>
+
+                    <!-- Divider -->
+                    <div class="divider"><span>OR</span></div>
+
+                    <!-- Social Login Buttons -->
+                    <div class="social-buttons">
+                        <button type="button" class="social-btn">
+                            <svg viewBox="0 0 24 24" width="18" height="18">
+                                <path fill="#EA4335" d="M12 5c1.6 0 3 .6 4.1 1.6l3.1-3.1C17.3 1.7 14.8 1 12 1 7.4 1 3.5 3.6 1.6 7.4l3.7 2.8C6.2 7.2 8.9 5 12 5z"/>
+                                <path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5c-.3 1.5-1.1 2.8-2.4 3.6l3.7 2.9c2.2-2 3.7-5 3.7-8.7z"/>
+                                <path fill="#FBBC05" d="M5.3 14.8c-.2-.8-.4-1.6-.4-2.5s.2-1.7.4-2.5L1.6 7C.6 9 0 11.2 0 13.5s.6 4.5 1.6 6.5l3.7-2.9z"/>
+                                <path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-3l-3.7-2.9c-1.1.7-2.5 1.2-4.3 1.2-3.1 0-5.8-2.1-6.7-5L1.6 17c1.9 3.9 5.8 7 10.4 7z"/>
+                            </svg>
+                            Google
+                        </button>
+                        <button type="button" class="social-btn">
+                            <svg viewBox="0 0 24 24" width="18" height="18">
+                                <circle cx="12" cy="12" r="11" fill="#1877F2"/>
+                                <path fill="#fff" d="M15.1 12.8l.4-2.6h-2.5V8.5c0-.7.3-1.4 1.5-1.4h1.1V4.9s-1-.2-2-.2c-2 0-3.3 1.2-3.3 3.4v2H8v2.6h2.3v6.3h2.7v-6.3h2.1z"/>
+                            </svg>
+                            Facebook
+                        </button>
+                    </div>
+
+                    <p class="switch-text">Don't have an account? <a href="#" class="toggle-register">Sign Up</a></p>
+                </form>
+            </div>
+
+            <!-- Register Form -->
+            <div class="form-box" id="register-form">
+                <form action="index.php" method="post">
+                    <h2>Create Account</h2>
+                    <p class="form-subtitle">Let's get started with your 30 days free trial.</p>
+
+                    <input type="text" placeholder="Name" name="name" required>
+                    <input type="email" placeholder="E-mail" name="email" autocomplete="off" required>
+                    <input type="password" placeholder="Password" name="password" autocomplete="off" required>
+                    <select name="role" required>
+                        <option value="">-- Select Role --</option>
+                        <option value="user">User</option>
+                        <option value="admin">Admin</option>
+                    </select>
+
+                    <button type="submit" name="register">Register</button>
+
+                    <!-- Divider -->
+                    <div class="divider"><span>OR</span></div>
+
+                    <!-- Social Login Buttons -->
+                    <div class="social-buttons">
+                        <button type="button" class="social-btn">
+                            <svg viewBox="0 0 24 24" width="18" height="18">
+                                <path fill="#EA4335" d="M12 5c1.6 0 3 .6 4.1 1.6l3.1-3.1C17.3 1.7 14.8 1 12 1 7.4 1 3.5 3.6 1.6 7.4l3.7 2.8C6.2 7.2 8.9 5 12 5z"/>
+                                <path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5c-.3 1.5-1.1 2.8-2.4 3.6l3.7 2.9c2.2-2 3.7-5 3.7-8.7z"/>
+                                <path fill="#FBBC05" d="M5.3 14.8c-.2-.8-.4-1.6-.4-2.5s.2-1.7.4-2.5L1.6 7C.6 9 0 11.2 0 13.5s.6 4.5 1.6 6.5l3.7-2.9z"/>
+                                <path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-3l-3.7-2.9c-1.1.7-2.5 1.2-4.3 1.2-3.1 0-5.8-2.1-6.7-5L1.6 17c1.9 3.9 5.8 7 10.4 7z"/>
+                            </svg>
+                            Google
+                        </button>
+                        <button type="button" class="social-btn">
+                            <svg viewBox="0 0 24 24" width="18" height="18">
+                                <circle cx="12" cy="12" r="11" fill="#1877F2"/>
+                                <path fill="#fff" d="M15.1 12.8l.4-2.6h-2.5V8.5c0-.7.3-1.4 1.5-1.4h1.1V4.9s-1-.2-2-.2c-2 0-3.3 1.2-3.3 3.4v2H8v2.6h2.3v6.3h2.7v-6.3h2.1z"/>
+                            </svg>
+                            Facebook
+                        </button>
+                    </div>
+
+                    <p class="switch-text">Already have an account? <a href="#" class="toggle-login">Login</a></p>
+                </form>
+            </div>
+
         </div>
     </div>
-    
-    
+
     <!-- JavaScript for switching between Login and Register forms -->
     <script src="index.js"></script>
 </body>

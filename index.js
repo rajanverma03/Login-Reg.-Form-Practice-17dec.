@@ -2,11 +2,11 @@
 const loginForm = document.getElementById("login-form");
 const registerForm = document.getElementById("register-form");
 
-// Get the "Register" and "Login" links inside each form
-const showRegisterLink = loginForm.querySelector("a");
-const showLoginLink = registerForm.querySelector("a");
+// Get the "Sign Up" and "Login" toggle links
+const showRegisterLink = loginForm.querySelector(".toggle-register");
+const showLoginLink = registerForm.querySelector(".toggle-login");
 
-// Switch from Login form to Register form when "Register" is clicked
+// Switch from Login form to Register form when "Sign Up" is clicked
 showRegisterLink.addEventListener("click", (event) => {
     event.preventDefault(); // Prevent the page from jumping to "#"
     loginForm.classList.remove("active");
